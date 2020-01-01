@@ -131,15 +131,21 @@ Co = WA<sup>T</sup> * WA
 
 Co[a,b] = number of works that authors a and b coauthored
 
-### Link cut at level 10
+### Link cut in Co at level 10
 
 Edges with weight at least 10.
 
 ![Cut10](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/cut10.svg)
 
-### Ps-cores at level
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/Cut10.pdf)
+
+### Ps-cores of Co at level 20
+
+For each node the sum of weights on incident edges is larger than 20.
 
 ![PsCore20](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/PsCore20.svg)
+
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/PsCore20.pdf)
 
 ## Fractional coauthorship network
 
@@ -148,4 +154,7 @@ The network N' is a Newman's normalization of the network WA. To compute it in P
 To get the fractional coauthorship network Ct' we compute the network N<sup>T</sup> * N', remove loops, and convert it to undirected network with sum weights.
 
 ![CtPsCore6](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/CtPsCore6.svg)
+
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/CtPsCore6.pdf)
+
 
