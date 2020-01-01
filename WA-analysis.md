@@ -155,6 +155,8 @@ The network N' is a Newman's normalization of the network WA. To compute it in P
 
 To get the fractional coauthorship network Ct' we compute the network N<sup>T</sup> * N', remove loops, and convert it to undirected network with sum weights.
 
+### Ps-cores of Ct' at level 6
+
 ![CtPsCore6](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/CtPsCore6.svg)
 
 [PDF](https://github.com/bavla/Tomo/raw/master/bib/res/CtPsCore6.pdf)
