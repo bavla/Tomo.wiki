@@ -57,3 +57,68 @@
         50      8507                     47.0000   Dolinar Gregor
 --------------------------------------------------------
 ```
+
+# Normalized WA
+
+We apply the macro Norm2
+https://github.com/bavla/biblio/tree/master/Pajek/macro
+The size of the vector is equal to the number of rows (7610).
+The fractional contribution is equal to the weighted indegree in the normalized network.
+ 
+```
+      Rank    Vertex                       Value   Id
+--------------------------------------------------------
+         1      7942                    157.1500   Repovš Dušan
+         2      7690                    146.9929   Mohar Bojan
+         3      8747                    125.9481   Perc Matjaž
+         4      7886                    118.9786   Klavžar Sandi
+         5      9416                    110.0833   Papageorgiou Nikolaos
+         6      9042                    108.7000   Radulescu Vicentiu
+         7      7889                    106.5000   Šemrl Peter
+         8      7998                     89.4167   Brešar Matej
+         9      7772                     77.5512   Žerovnik Janez
+        10      8327                     76.0360   Randić Milan
+        11      7723                     72.5000   Globevnik Josip
+        12      9098                     67.7667   Banakh Taras
+        13      8046                     65.8333   Forstnerič Franc
+        14      8359                     64.7833   Škrekovski Riste
+        15      7741                     60.3815   Marušič Dragan
+        16      7692                     56.1600   Pisanski Tomaž
+        17      8939                     53.7833   Dikranian Dikran
+        18      9036                     46.8151   Stevanović Dragan
+        19      8621                     44.3929   Romanovskij Valerij
+        20      7805                     44.0000   Vukman Joso
+        21      9364                     40.5000   Molica Bisci Giovanni
+        22      8716                     38.4000   Fošner Ajda
+        23      8445                     38.2452   Brešar Boštjan
+        24      8864                     35.5139   Cabello Justo Sergio
+        25      7666                     34.6667   Magajna Bojan
+        26      8155                     34.1353   Drnovšek Roman
+        27      9223                     33.8667   Dobson Edward Tauscher
+        28      9048                     33.4845   Milanič Martin
+        29      8030                     31.8020   Omladič Matjaž
+        30      8513                     31.5667   Potočnik Primož
+        31      8598                     30.3667   Moravec Primož
+        32      8516                     30.0583   Kuzma Bojan
+        33      8465                     29.6532   Vidmar Gaj
+        34      7665                     29.0333   Batagelj Vladimir
+        35      8689                     28.7833   Klep Igor
+        36      8020                     28.7667   Krivec Rajmund
+        37      9210                     28.7000   Szolnoki Attila
+        38      8911                     28.7000   Pasalic Enes
+        39      8330                     28.4500   Cimprič Jakob
+        40      9258                     25.0833   Cristea Irina Elena
+        41      9328                     24.7333   Knor Martin
+        42      7691                     24.6167   Petkovšek Marko
+        43      8664                     23.9500   Miklavič Štefko
+        44      8092                     23.9167   Pavešić Petar
+        45     11444                     23.8333   Gasiński Leszek
+        46      9259                     22.7850   Pržulj Nataša
+        47      7830                     22.7000   Gravner Janko
+        48      9389                     22.3333   Simpson Alexander Keith
+        49      8395                     21.6167   Bauer Andrej
+        50      9384                     21.1667   Servadei Raffaella
+--------------------------------------------------------
+```
+
+
