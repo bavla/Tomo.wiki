@@ -2,6 +2,8 @@
 
 The two-mode network WA has 12545 nodes, 7610 works, and 4935 authors. It has 20105 links.
 
+[Results files](https://github.com/bavla/Tomo/tree/master/bib/res)
+
 ## Indegrees
 
 The indegree of an author a is equal to the number of works that a coauthored.
