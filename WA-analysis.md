@@ -1,5 +1,7 @@
 # WA analysis
 
+The two-mode network WA has 12545 nodes, 7610 works, and 4935 authors. It has 20105 links.
+
 ## Indegrees
 
 ```
