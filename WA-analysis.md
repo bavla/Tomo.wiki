@@ -125,4 +125,16 @@ The fractional contribution is equal to the weighted indegree in the normalized 
 --------------------------------------------------------
 ```
 
+## Coauthorship network Co
+
+Co = WA<sup>T</sup> * WA
+
+Co[a,b] = number of works that authors a and b coauthored
+
+## Fractional coauthorship network
+
+The network N' is a Newman's normalization of the network WA. To compute it in Pajek we use the macro Norm2p
+
+To get the fractional coauthorship network Ct' we compute the network N<sup>T</sup> * N', remove loops, and convert it to undirected network with sum weights.
+
 
