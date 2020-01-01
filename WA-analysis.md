@@ -131,10 +131,21 @@ Co = WA<sup>T</sup> * WA
 
 Co[a,b] = number of works that authors a and b coauthored
 
+### Link cut at level 10
+
+Edges with weight at least 10.
+
+![Cut10](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/cut10.svg)
+
+### Ps-cores at level
+
+![PsCore20](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/PsCore20.svg)
+
 ## Fractional coauthorship network
 
 The network N' is a Newman's normalization of the network WA. To compute it in Pajek we use the macro Norm2p
 
 To get the fractional coauthorship network Ct' we compute the network N<sup>T</sup> * N', remove loops, and convert it to undirected network with sum weights.
 
+![CtPsCore6](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/CtPsCore6.svg)
 
