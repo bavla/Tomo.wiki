@@ -168,10 +168,10 @@ There are 149 islands with the following distribution of their sizes
 ```
 > table(as.vector(table(v4)))
 
-   2    3    4    5    6    7    8    9   10   11   12   13   14   16   17   19   20   21   25   26   30 
-  41   25   15   12    7    5    2    4    4    2    7    3    1    3    2    1    3    1    2    1    1 
-  31   33   40   42   47   49   50 3750 
-   1    1    1    1    1    1    1    1 
+   2    3    4    5    6    7    8    9   10   11   12   13   14   16   17   19   20   21
+  41   25   15   12    7    5    2    4    4    2    7    3    1    3    2    1    3    1 
+  25   26   30   31   33   40   42   47   49   50 3750 
+   2    1    1    1    1    1    1    1    1    1    1 
 ```
 We split them to three groups according to their sizes 
 - 1-15, sizes 20-50
