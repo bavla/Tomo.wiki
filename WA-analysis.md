@@ -177,3 +177,19 @@ We split them to three groups according to their sizes
 - 1-15, sizes 20-50
 - 16-68, sizes 5-19
 - 69-149, sizes 2-4 
+
+**Islands 1-15**
+![Islands 1-15](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/Islands1-15.svg)
+
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/Islands1-15.pdf)
+
+**Islands 16-68**
+![Islands 16-68](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/Islands16-68.svg)
+
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/Islands16-68.pdf)
+
+**Islands 69-149**
+![Islands 69-149](https://raw.githubusercontent.com/bavla/Tomo/master/bib/res/Islands69-149.svg)
+
+[PDF](https://github.com/bavla/Tomo/raw/master/bib/res/Islands69-149.pdf)
+
